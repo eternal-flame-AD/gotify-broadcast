@@ -28,7 +28,7 @@ The `channels` key in the configuration describes which channels you are using. 
 
 The `name` parameter is used to identify the channel. It must be unique and is required while sending broadcasts.
 
-The `public` parameter specifies whether this channel will be visible to other users in the `Displayer` panel in their WebUI. If this is set to `false`, they will not be able to see this channel on the WebUI, but they can still recieve messages from this broadcast. Thus, it is recommended to set a receiver filter which defaults to `Reject` on private channels.
+The `public` parameter specifies whether this channel will be visible to other users in the `Displayer` panel in their WebUI. If this is set to `false`, they will not be able to see this channel on the WebUI, but they can still receive messages from this broadcast. Thus, it is recommended to set a receiver filter which defaults to `Reject` on private channels.
 
 ```yaml
 channels:
